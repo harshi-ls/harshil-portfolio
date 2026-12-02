@@ -734,8 +734,6 @@ export default function MaxPortfolio() {
 >
         <h2 className="text-4xl font-bold mb-12">Experience</h2>
 
-       
-
         <div className="space-y-8">
           <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
             <div className="flex flex-wrap items-center justify-between gap-4">
