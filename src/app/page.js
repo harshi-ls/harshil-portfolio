@@ -734,29 +734,7 @@ export default function MaxPortfolio() {
 >
         <h2 className="text-4xl font-bold mb-12">Experience</h2>
 
-        <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
-  <div className="flex flex-wrap items-center justify-between gap-4">
-    <div>
-      <h3 className="text-2xl font-bold">Digital Affairs Engineer</h3>
-      <p className="text-cyan-400 mt-2">
-        IGME IT · Assigned to Khalifa Fund, Abu Dhabi Government
-      </p>
-    </div>
-
-    <div className={`${darkMode ? "text-gray-400" : "text-gray-600"}`}>
-      08/2026 - Present
-    </div>
-  </div>
-
-  <p className="text-gray-400 mt-6 leading-relaxed">
-    Provide daily technical support to end users, troubleshoot hardware and
-    software issues, and assist with Microsoft 365 migration activities. Manage
-    user accounts, groups, and access permissions in Active Directory, and
-    support endpoint administration through Microsoft Intune. Track IT assets,
-    maintain equipment records, assist with device setup and configuration, and
-    document support requests and resolutions.
-  </p>
-</div>
+       
 
         <div className="space-y-8">
           <div className="rounded-[2rem] border border-white/10 bg-white/5 p-8">
